@@ -19,6 +19,9 @@ body{
         transform: rotate(15deg);
     }
 }
+#hellooo{
+    display: none;
+}
 #start{
     text-align: center;
     font-weight: 700;
@@ -37,5 +40,6 @@ body{
     background:red;
 }
 #monkey{
-    width: 200px;width: 200px
+    width: 200px;
+    display:none;
 }
